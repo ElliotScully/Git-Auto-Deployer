@@ -2,13 +2,13 @@
   "name": "git-auto-deployer",
   "version": "1.0.0",
   "description": "",
-  "homepage": "https://github.com/DarkEden-coding/Git-Auto-Deployer#readme",
+  "homepage": "https://github.com/ElliotScully/Git-Auto-Deployer#readme",
   "bugs": {
-    "url": "https://github.com/DarkEden-coding/Git-Auto-Deployer/issues"
+    "url": "https://github.com/ElliotScully/Git-Auto-Deployer/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/DarkEden-coding/Git-Auto-Deployer.git"
+    "url": "git+https://github.com/ElliotScully/Git-Auto-Deployer.git"
   },
   "license": "ISC",
   "author": "",
